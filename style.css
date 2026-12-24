@@ -153,3 +153,5 @@ a{color:inherit}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{ou
 }
 
 .phone-photo{overflow:visible}
+
+@media(min-width:651px){.cover-hero .native-hero-description{width:24%}}
