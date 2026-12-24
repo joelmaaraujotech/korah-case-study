@@ -1,21 +1,136 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Korah Pilates Studio — UX/UI Case Study">
-  <title>Korah — UX/UI Case Study</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Korah — estudo de caso UX/UI de um estúdio de pilates.">
+<title>Korah — UX/UI Case Study</title>
+<link rel="preload" href="assets/fonts/manrope-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main aria-label="Korah case study">
-    <img src="assets/design-1.jpeg" width="864" height="1152" alt="Design 1: Cover and client brief" fetchpriority="high">
-    <img src="assets/design-2.jpeg" width="864" height="1152" alt="Design 2: Design approach and visual language">
-    <img src="assets/design-3.jpeg" width="864" height="1152" alt="Design 3: Desktop experience">
-    <img src="assets/design-4.jpeg" width="864" height="1152" alt="Design 4: Classes, instructors and schedules">
-    <img src="assets/design-5.jpeg" width="864" height="1152" alt="Design 5: Testimonials and plans">
-    <img src="assets/design-6.jpeg" width="864" height="1152" alt="Design 6: First class and contact">
-    <img src="assets/design-7.jpeg" width="864" height="1152" alt="Design 7: Mobile experience">
-  </main>
-</body>
-</html>
+<main class="case">
+<section class="panel pink intro" id="design-1" aria-labelledby="cover-title">
+  <div class="section-label"><span>01 / TELA PRINCIPAL</span></div>
+  <h1 id="cover-title">Ritmo calmo.<br>Primeiro passo claro.</h1>
+  <div class="crop cover-mockup" style="--image:url('assets/design-1.jpeg');--cw:772;--ch:431;--sx:111.917%;--sy:267.285%;--px:41.304%;--py:25.243%" role="img" aria-label="Apresentação original da página inicial da Korah em mockups desktop e mobile"></div>
+  <div class="section-label brief-label"><span>02 / BRIEFING DO CLIENTE</span><span>OBJETIVO E PÚBLICO</span></div>
+  <div class="brief-grid">
+    <h2>Atenção pessoal.<br>Desde a primeira tela.</h2>
+    <div class="card pink-card deadline"><span class="eyebrow">PRAZO DE ENTREGA</span><strong>5 dias</strong></div>
+    <div class="card white-card audience"><span class="eyebrow">01 / PARA QUEM E POR QUÊ</span><h3>Ajudar a decidir pela aula</h3><p>Público — mulheres de 25–45 anos com trabalho sedentário, cansaço nas costas e pescoço. Linha própria — para gestantes.</p><p>Muitas testam pilates pela primeira vez e temem não dar conta em grupo. A tarefa da landing page é mostrar o apoio da instrutora e levar à inscrição na aula experimental.</p></div>
+    <div class="card navy-card journey"><span class="eyebrow">JORNADA DO USUÁRIO</span><h3>Da descoberta<br>à primeira aula</h3><div class="journey-steps"><span>Estúdio</span><span aria-hidden="true">→</span><span>Aula</span><span aria-hidden="true">→</span><span>Agendamento</span></div></div>
+  </div>
+</section>
+<section class="panel pink strategy" id="design-2" aria-labelledby="approach-title">
+  <div class="section-label"><span>03 / ABORDAGEM DE DESIGN</span><span>DA LÓGICA À FORMA</span></div>
+  <h2 id="approach-title">Da estrutura —<br>a uma experiência completa.</h2>
+  <div class="strategy-grid">
+    <article class="card white-card"><span class="eyebrow">01</span><h3>Estrutura e roteiro</h3><p>Blocos organizados da apresentação à escolha: estúdio → modalidades → instrutoras → horários → condições. A página responde às dúvidas da visitante na sequência.</p></article>
+    <article class="card white-card"><span class="eyebrow">02</span><h3>Hierarquia visual</h3><p>A escala dos títulos separa o principal dos detalhes. Oferta, valor da aula experimental e botão de agendar reunidos na primeira tela.</p></article>
+    <article class="card white-card"><span class="eyebrow">03</span><h3>Ritmo e composição</h3><p>Fotos de diferentes escalas, respiro visual e troca de fundo definem o ritmo da leitura. Landing page longa dividida em blocos temáticos.</p></article>
+    <article class="card white-card"><span class="eyebrow">04</span><h3>Agendar no momento certo</h3><p>Botões repetidos integrados ao roteiro da página. Após conhecer serviços e condições, não é preciso voltar ao topo para agendar.</p></article>
+    <article class="card pink-card"><span class="eyebrow">05</span><h3>Mobile como composição própria</h3><p>A versão mobile reorganiza o grid e a ordem de leitura. O conteúdo vira coluna única e a ação principal mantém destaque.</p></article>
+  </div>
+  <p class="sequence">Roteiro → hierarquia → composição → ação → mobile</p>
+  <div class="section-label visual-label"><span>04 / LINGUAGEM VISUAL</span><span>FONTES E CORES</span></div>
+  <div class="visual-grid">
+    <div><h2>Calma em<br>cada detalhe.</h2><p class="type-display">Manrope</p><p class="muted small">Tipografia do case</p><p class="glyphs">Aa Bb Cc Dd Ee Ff Gg<br>Аа Бб Вв Гг Дд Её Жж Зз<br>0123456789</p><div class="type-weights"><span class="pill navy-card">Light</span><span class="pill pink-card">Regular</span></div></div>
+    <div class="swatches"><div class="swatch navy-card"><span>Azul profundo</span><span>#06265B</span></div><div class="swatch pink-card"><span>Rosa-pó</span><span>#F4B1CA</span></div><div class="swatch white-card"><span>Claro</span><span>#FFFFFF</span></div></div>
+  </div>
+  <p class="closing-note">Respiro, títulos leves e contraste suave prolongam o caráter da Korah.</p>
+</section>
+<section class="panel navy desktop" id="design-3" aria-labelledby="desktop-title">
+  <div class="section-label"><span>05 / DESKTOP EXPERIENCE</span></div>
+  <h2 id="desktop-title">Página inicial.<br>Da descoberta ao agendamento.</h2>
+  <p class="subtitle">A história contínua do estúdio — em uma rolagem longa.</p>
+  <div class="mockup-frame" id="studio">
+    <div class="browser-bar"><span aria-hidden="true" class="dots">● ● ●</span><span>korah / estúdio de pilates</span></div>
+    <div class="hero-visual">
+      <div class="crop" style="--image:url('assets/design-3.jpeg');--cw:623;--ch:386;--sx:138.684%;--sy:298.446%;--px:49.793%;--py:39.817%" role="img" aria-label="Imagem original do estúdio, mulher no reformer e composição visual Korah"></div>
+      <a class="hero-cta action pink-action" href="#first-class">agendar experimental</a>
+      <a class="hero-nav action outline-white" href="#first-class">agendar</a>
+    </div>
+    <div class="studio-content method" id="method">
+      <h3>menos pessoas. movimentos mais precisos. <strong>mais você.</strong></h3>
+      <p>Abrimos a Korah porque cansamos de estúdios onde a instrutora conta repetições olhando para o celular. Aqui são seis reformers, uma instrutora e meia hora de silêncio para você depois do trabalho.</p>
+      <a class="action outline" href="#modalities">sobre o método</a>
+      <div class="method-photos">
+        <div class="crop method-left" style="--image:url('assets/design-3.jpeg');--cw:107;--ch:104;--sx:807.477%;--sy:1107.692%;--px:22.325%;--py:98.664%" role="img" aria-label="Detalhe de exercício no reformer"></div>
+        <div class="crop method-center" style="--image:url('assets/design-3.jpeg');--cw:257;--ch:238;--sx:336.187%;--sy:484.034%;--px:49.918%;--py:98.468%" role="img" aria-label="Mulher praticando pilates"></div>
+        <div class="crop method-right" style="--image:url('assets/design-3.jpeg');--cw:107;--ch:87;--sx:807.477%;--sy:1324.138%;--px:77.675%;--py:84.319%" role="img" aria-label="Reformers no estúdio"></div>
+      </div>
+    </div>
+    <section class="studio-content modalities" id="design-4" aria-labelledby="modalities">
+      <div class="crop modality-photo" style="--image:url('assets/design-4.jpeg');--cw:164;--ch:236;--sx:526.829%;--sy:488.136%;--px:24.429%;--py:6.223%" role="img" aria-label="Demonstração de exercício de pilates em reformer"></div>
+      <div class="modality-copy"><h3 id="modalities">Modalidades</h3>
+        <dl class="modality-list">
+          <div><dt>reformer</dt><dd><strong>55 min —</strong><br>Força, postura e mobilidade no aparelho.</dd></div>
+          <div><dt>mat pilates</dt><dd><strong>50 min —</strong><br>Musculatura profunda e respiração, no colchonete.</dd></div>
+          <div><dt>para gestantes</dt><dd><strong>45 min —</strong><br>Suave e seguro, a partir do segundo trimestre.</dd></div>
+          <div><dt>alongamento</dt><dd><strong>60 min —</strong><br>Mobilidade da coluna e leveza no corpo.</dd></div>
+        </dl><a class="text-link" href="#schedule">ver horários da modalidade</a>
+      </div>
+    </section>
+    <section class="studio-content instructors" id="instructors" aria-labelledby="instructor-title">
+      <div class="instructor-hero"><h3 id="instructor-title">INSTRUTORAS</h3><div class="crop instructor-photo" style="--image:url('assets/design-4.jpeg');--cw:119;--ch:141;--sx:726.05%;--sy:817.021%;--px:28.993%;--py:40.455%" role="img" aria-label="Retrato original da instrutora Anna"></div><p>Anna — reformer e mat pilates, sete anos de prática. Conduz turmas da manhã.</p></div>
+      <div class="instructor-list"><div><h4>anna</h4><p>reformer, 7 anos</p></div><div><h4>maria</h4><p>para gestantes, 5 anos</p></div><div><h4>olga</h4><p>alongamento, 4 anos</p></div><div><h4>marina</h4><p>mat pilates, 4 anos</p></div></div>
+    </section>
+    <section class="studio-content schedule" id="schedule" aria-labelledby="schedule-title">
+      <h3 id="schedule-title">Horários</h3>
+      <div class="table-wrap"><table aria-label="Exemplo de horários das aulas"><tbody>
+      <tr><td>08:00</td><th scope="row">reformer</th><td>Anna</td><td>restam 2 vagas</td></tr>
+      <tr><td>10:00</td><th scope="row">mat pilates</th><td>Olga</td><td>há vagas</td></tr>
+      <tr><td>12:00</td><th scope="row">para gestantes</th><td>Maria</td><td>há vagas</td></tr>
+      <tr><td>19:00</td><th scope="row">reformer</th><td>Marina</td><td>última vaga</td></tr>
+      <tr><td>20:30</td><th scope="row">alongamento</th><td>Olga</td><td>há vagas</td></tr>
+      </tbody></table></div>
+      <div class="actions"><a href="#first-class" class="action navy-action">agendar</a><a href="#schedule" class="action outline">ver horários completos</a></div>
+      <p class="marquee"><span>força</span> equilíbrio silêncio <span>força</span> equilíbrio</p>
+    </section>
+    <section class="studio-content reviews" id="design-5" aria-labelledby="review-title">
+      <div class="review-heading"><h3 id="review-title">Avaliações</h3><p class="rating">4,9 <span>de 5<br>300 avaliações</span></p></div>
+      <blockquote>«Seis pessoas na sala, e a instrutora olha o tempo todo para você, e não para o celular»</blockquote><p class="small">Alina, 29, treina há um ano</p>
+      <div class="review-list" id="review-list" tabindex="0" aria-label="Depoimentos">
+        <article class="review-card"><p>«Tinha medo de ser a mais travada da turma. Mas aqui ninguém julga»</p><small>Sveta, 41, treina há seis meses</small></article>
+        <article class="review-card"><p>«A turma das oito da manhã salvou minha rotina. Uma hora antes do trabalho, e o dia todo muda»</p><small>Ira, 27, treina há oito meses</small></article>
+        <article class="review-card"><p>«Cheguei com o pescoço travado depois do trabalho. Em dois meses a dor sumiu de vez»</p><small>Kalia, 34, treina há quatro meses</small></article>
+      </div>
+      <div class="review-controls"><button type="button" class="circle" data-scroll="-1" aria-label="Depoimento anterior">←</button><button type="button" class="circle" data-scroll="1" aria-label="Próximo depoimento">→</button></div>
+    </section>
+    <section class="studio-content plans" id="plans" aria-labelledby="plan-title">
+      <h3 id="plan-title">Planos</h3>
+      <div class="plan-grid">
+        <div class="plan-intro"><h4>sem condições<br>ocultas</h4><p>O plano vale por um mês. Pausa de 7 dias incluída em qualquer plano. A aula experimental é abatida se você comprar um plano no mesmo dia.</p></div>
+        <article class="plan pink-card"><h4>4 aulas</h4><p>para conhecer</p><div class="plan-bottom"><p>R$ 800</p><a class="action outline" href="#contact">comprar</a></div></article>
+        <article class="plan navy-card featured"><span class="plan-badge">mais pedido</span><h4>8 aulas</h4><p>melhor ritmo: duas vezes por semana</p><div class="plan-bottom"><p>R$ 1 440</p><a class="action pink-action" href="#contact">comprar</a></div></article>
+        <article class="plan pink-card"><h4>ilimitado</h4><p>todas as modalidades, sem limites</p><div class="plan-bottom"><p>R$ 2 200</p><a class="action outline" href="#contact">comprar</a></div></article>
+      </div>
+    </section>
+    <section class="studio-content first-class" id="design-6" aria-labelledby="first-class">
+      <div class="arch"><h3 id="first-class">Primeira aula</h3><p class="first-price">por R$ 99</p><p class="first-copy">Você conhece a instrutora e o reformer, e nós indicamos a modalidade ideal para o seu objetivo.</p><a href="#contact" class="action pink-action">agendar</a>
+      <div class="gallery">
+        <div class="crop" style="--image:url('assets/design-6.jpeg');--cw:197;--ch:143;--sx:438.579%;--sy:805.594%;--px:10.345%;--py:45.094%" role="img" aria-label="Turma de pilates no reformer"></div>
+        <div class="crop" style="--image:url('assets/design-6.jpeg');--cw:194;--ch:205;--sx:445.361%;--sy:561.951%;--px:42.09%;--py:41.499%" role="img" aria-label="Instrutora acompanha aluna durante exercício"></div>
+        <div class="crop" style="--image:url('assets/design-6.jpeg');--cw:89;--ch:123;--sx:970.787%;--sy:936.585%;--px:63.613%;--py:46.162%" role="img" aria-label="Detalhes do ambiente do estúdio"></div>
+        <div class="crop" style="--image:url('assets/design-6.jpeg');--cw:197;--ch:164;--sx:438.579%;--sy:702.439%;--px:89.505%;--py:43.927%" role="img" aria-label="Aluna praticando pilates"></div>
+      </div>
+      <div class="contact-grid" id="contact"><div><h3>Contato</h3><a href="#first-class" class="action pink-action">agendar</a><p class="small">Política de privacidade</p></div><div><h4>Endereço</h4><p>Rua Exemplo, 12, 3° andar<br>5 minutos do metrô</p></div><div><h4>Horário</h4><p>todos os dias das 7h às 22h, sem folga</p></div><div><h4>Telefone</h4><p>+55 11 90000-0000</p><h4>Instagram</h4><p>@korah_pilates</p></div></div>
+      <p class="wordmark" aria-label="Korah">korah</p></div>
+    </section>
+  </div>
+</section>
+<section class="panel pink mobile" id="design-7" aria-labelledby="mobile-title">
+  <div class="section-label"><span>06 / MOBILE</span></div>
+  <h2 id="mobile-title">Atenção a você.<br>Sempre à mão.</h2>
+  <p class="subtitle">O mesmo caráter — em formato compacto.</p>
+  <div class="crop mobile-mockups" style="--image:url('assets/design-7.jpeg');--cw:776;--ch:833;--sx:111.34%;--sy:138.295%;--px:43.182%;--py:87.774%" role="img" aria-label="Três mockups originais de smartphone: apresentação do estúdio; atmosfera e modalidades; escolha e agendamento"></div>
+  <div class="mobile-detail">
+    <figure><div class="crop" style="--image:url('assets/design-7.jpeg');--cw:259;--ch:743;--sx:333.591%;--sy:155.047%;--px:8.099%;--py:76.039%" role="img" aria-label="Tela original de apresentação do estúdio"></div><figcaption>Apresentação do estúdio</figcaption></figure>
+    <figure><div class="crop" style="--image:url('assets/design-7.jpeg');--cw:223;--ch:795;--sx:387.444%;--sy:144.906%;--px:50.078%;--py:80.392%" role="img" aria-label="Tela original de atmosfera e modalidades"></div><figcaption>Atmosfera e modalidades</figcaption></figure>
+    <figure><div class="crop" style="--image:url('assets/design-7.jpeg');--cw:255;--ch:669;--sx:338.824%;--sy:172.197%;--px:90.969%;--py:75.569%" role="img" aria-label="Tela original de escolha e agendamento"></div><figcaption>Escolha e agendamento</figcaption></figure>
+  </div>
+</section>
+</main>
+<script src="script.js" defer></script>
+</body></html>

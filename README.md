@@ -1,7 +1,6 @@
 # Korah — UX/UI Case Study
 
-Seven original JPEG designs presented in order in a seamless responsive page. Files are preserved byte for byte, without re-encoding, cropping, filters or visual overlays. The layout scales down to fit small screens and is centered on larger screens at the originals' native width (864 px).
+Responsive hybrid case study in Portuguese. Manrope is served locally under SIL OFL (license in assets/fonts). The seven source JPEG files remain byte-for-byte unchanged and are used as CSS crops for the photographs and original mockups. Main text, titles, cards, pricing, schedule and primary demo buttons are native HTML/CSS; links navigate within this case study, not to real booking or payment services. The original, unchanged image-only page is also available at /original.html.
 
-Static HTML/CSS; no build or dependencies. Vercel production branch: main.
-
-**Live case study:** https://korah-case-study.vercel.app/
+Preview branch: responsive-editable. Production branch: main.
+Public website: https://korah-case-study.vercel.app/
