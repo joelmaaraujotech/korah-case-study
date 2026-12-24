@@ -44,3 +44,12 @@ a{color:inherit}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{ou
 @media(max-width:360px){.panel{padding-left:12px;padding-right:12px}.desktop{padding-left:5px;padding-right:5px}.studio-content{padding-left:12px;padding-right:12px}.schedule th{font-size:12px}.schedule td{font-size:9px}.contact-grid{grid-template-columns:1fr}.plan-grid{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:600px){.hero-cta{position:static;width:auto;min-height:44px;font-size:13px;margin:12px auto;display:table;padding:12px 22px}.hero-nav{display:none}.gallery .crop{max-height:none}.action:not(.hero-cta){min-height:44px}.rating{flex-shrink:0}}
+/* Keep the testimonial navigation visually aligned with the original mockup. */
+.review-list{scrollbar-width:none}.review-list::-webkit-scrollbar{display:none}
+@media(max-width:600px){
+  .schedule tbody,.schedule tr{display:block}
+  .schedule tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:3px 12px;border-bottom:1px solid #06265b20;padding:12px 0}
+  .schedule td,.schedule th{font-size:13px;padding:2px 0;text-align:left}
+  .schedule th{font-size:16px;line-height:1.25}
+  .schedule td:last-child{text-align:left}
+}
