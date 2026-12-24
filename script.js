@@ -13,3 +13,8 @@ reviews.addEventListener('scroll',syncReviewControls,{passive:true});
 window.addEventListener('resize',syncReviewControls,{passive:true});
 document.fonts.ready.then(syncReviewControls);
 syncReviewControls();
+
+// Close a compact navigation menu after navigating to the corresponding case section.
+document.querySelectorAll('.mock-menu nav a').forEach(link => link.addEventListener('click', () => {
+  link.closest('details').open = false;
+}));
