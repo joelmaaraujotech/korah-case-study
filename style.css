@@ -288,3 +288,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .phone-photo{display:flex;flex-direction:column;aspect-ratio:auto;background:var(--navy)}
 .phone-photo img{width:100%;height:auto;aspect-ratio:1.28;object-fit:cover}
 .phone-header{position:relative;order:-1;top:auto;left:auto;right:auto;inset:auto;min-height:56px;padding:.5rem .85rem;border-radius:0}
+
+/* Allow long headings and decorative wordmarks to fit increased text spacing. */
+h1,h2,h3,h4{overflow-wrap:anywhere;min-width:0}
+.wordmark{font-size:clamp(3rem,20vw,17rem);white-space:nowrap;overflow:hidden}
