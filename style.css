@@ -155,3 +155,65 @@ a{color:inherit}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{ou
 .phone-photo{overflow:visible}
 
 @media(min-width:651px){.cover-hero .native-hero-description{width:24%}}
+
+
+/* Typography-only accessibility review. Preserve all approved mockup geometry,
+   photographs, visual placement, text over photography, and the original palette. */
+html{font-size:100%}
+body{font-size:clamp(1rem,calc(.875rem + .35vw),1.25rem);line-height:1.6}
+h1,h2{font-size:clamp(2rem,5.25vw,5rem);line-height:1.16;overflow-wrap:anywhere}
+h3{font-size:clamp(1.375rem,2.4vw,2.25rem);line-height:1.28;overflow-wrap:anywhere}
+h4{font-size:clamp(1.0625rem,1.7vw,1.5rem);line-height:1.35;overflow-wrap:anywhere}
+.brief-grid h2{font-size:clamp(2rem,4.65vw,4.375rem)}
+.studio-content{font-size:clamp(1rem,calc(.92rem + .3vw),1.125rem)}
+.section-label,.eyebrow,.plan-badge{font-size:clamp(.8125rem,1.05vw,.9375rem);line-height:1.5}
+.small,.pill,.modality-list dd,.instructor-list p,.rating span,.plan>p,.contact-grid p,.contact-grid h4{font-size:clamp(.875rem,1.08vw,1rem);line-height:1.5}
+.sequence,.closing-note,.journey-steps,.text-link,.instructor-hero p,.plan-intro p{font-size:clamp(.9375rem,1.3vw,1.125rem);line-height:1.6}
+.subtitle{font-size:clamp(1.125rem,1.7vw,1.5rem);opacity:1}
+.muted{color:var(--navy)}
+.glyphs{overflow-wrap:anywhere}
+.swatch span:last-child{font-size:max(.875rem,.77em)}
+.action{font-size:clamp(.9375rem,1.15vw,1rem);min-height:44px;min-width:44px;white-space:normal;line-height:1.3;max-width:100%;overflow-wrap:anywhere;padding:.75em 1em}
+.plan .action{padding:.7em 1em}
+.plan-bottom p{white-space:normal;overflow-wrap:anywhere}
+.plan h4{font-size:clamp(1.0625rem,1.4vw,1.375rem)}
+.method h3{font-size:clamp(1.375rem,2.65vw,2.375rem)}
+.modality-list dt{font-size:clamp(1.0625rem,2vw,1.75rem);line-height:1.35;overflow-wrap:anywhere}
+.schedule th{font-size:clamp(1rem,1.65vw,1.5rem);line-height:1.4}
+.schedule td{font-size:clamp(.875rem,1.15vw,1rem);line-height:1.5}
+.review-heading{flex-wrap:wrap}
+.review-card small{font-size:.875rem;line-height:1.5}
+.review-controls .circle{width:44px;height:44px}
+.contact-grid p{overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{
+ outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 6px var(--white)
+}
+.phone-figure figcaption{font-size:clamp(.875rem,1.4vw,1.125rem);line-height:1.5}
+.phone-figure .phone-hero-copy p,.phone-method-copy p,.phone-modalities dd,.phone-plans>p,.phone-plan p{
+ font-size:clamp(.875rem,4.5cqw,1rem);line-height:1.55
+}
+.phone-figure .mock-cta{font-size:clamp(.875rem,4.8cqw,1rem);min-height:44px;line-height:1.3;max-width:100%;overflow-wrap:anywhere}
+.phone-figure .phone-plan>div{flex-wrap:wrap}
+.phone-figure .phone-plan strong{white-space:normal}
+.phone-figure .phone-header .mock-menu summary{min-width:44px;min-height:44px}
+.phone-figure .phone-method-copy h3,.phone-figure .phone-modalities h3{font-size:clamp(1.125rem,8cqw,1.75rem)}
+.phone-figure .phone-modalities dt,.phone-figure .phone-plans>h4,.phone-figure .phone-plan h4{font-size:clamp(1rem,7cqw,1.5rem)}
+/* Only the already-reflowed hero at narrow widths receives a standard reading size.
+   The original desktop thumbnail and its overlap remain unchanged. */
+@media(max-width:650px){
+ .full-hero .native-hero-description{font-size:clamp(1rem,3.8cqw,1.125rem);line-height:1.55}
+ .full-hero .native-hero-description .mock-cta{font-size:.9375rem;min-height:44px}
+ .full-hero .mock-menu summary{min-width:44px;min-height:44px}
+ .schedule td,.schedule th{font-size:1rem}
+}
+@media(min-width:651px){
+ .full-hero .native-hero-description{font-size:clamp(.8125rem,1.37cqw,1.0625rem)}
+ .full-hero .native-hero-description .mock-cta{font-size:clamp(.8125rem,1.25cqw,1rem)}
+}
+/* Preserve the optical size of the cover composition's miniature screen. */
+.cover-hero .native-hero-title h3{font-size:4.15cqw;line-height:1.24}
+.cover-phone .phone-hero-copy h3{font-size:10.1cqw;line-height:1.23}
+.cover-phone .phone-hero-copy p{line-height:1.5}
+
+/* Match the approved title-to-mockup spacing on the opening screen. */
+.intro h1{font-size:clamp(32px,5.25vw,80px);line-height:1.13;letter-spacing:-.055em}
