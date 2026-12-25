@@ -18,3 +18,13 @@ syncReviewControls();
 document.querySelectorAll('.mock-menu nav a').forEach(link => link.addEventListener('click', () => {
   link.closest('details').open = false;
 }));
+
+// Allow readable mockup enlargement without a modal or a second copy of the content.
+document.querySelectorAll('[data-expand-mockups]').forEach(button => {
+  const target = document.getElementById(button.getAttribute('aria-controls'));
+  button.addEventListener('click', () => {
+    const expanded = button.getAttribute('aria-pressed') !== 'true';
+    button.setAttribute('aria-pressed', String(expanded));
+    target.classList.toggle('is-expanded', expanded);
+  });
+});
