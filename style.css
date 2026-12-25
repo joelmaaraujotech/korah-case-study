@@ -217,3 +217,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 
 /* Match the approved title-to-mockup spacing on the opening screen. */
 .intro h1{font-size:clamp(32px,5.25vw,80px);line-height:1.13;letter-spacing:-.055em}
+
+/* Keep the exact measurements of the original cover, including the preceding label. */
+.intro>.section-label:first-child{font-size:clamp(10px,1.06vw,15px);line-height:1.4}
+.cover-demo{line-height:1.55}
+@media(max-width:600px){.intro>.section-label:first-child{font-size:10px}}
