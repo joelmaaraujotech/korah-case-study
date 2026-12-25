@@ -277,3 +277,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
  .phone-plan .mock-cta{width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Retain a clear central view of the photographic subject. */
+@container(min-width:43.001rem){
+ .native-hero .hero-scene{grid-template-columns:minmax(0, .35fr) minmax(0,.32fr) minmax(0,.33fr);column-gap:clamp(.65rem,1.3cqw,1.3rem)}
+ .native-hero .native-hero-title{grid-column:1;background:#06265bce;padding:clamp(.7rem,1.2cqw,1.25rem)}
+ .native-hero .native-hero-description{grid-column:3;background:#06265bce;padding:clamp(.7rem,1.2cqw,1.25rem)}
+ .native-hero .native-hero-title h3{font-size:clamp(1.5rem,3.55cqw,2.65rem)}
+}
+.phone-photo{display:flex;flex-direction:column;aspect-ratio:auto;background:var(--navy)}
+.phone-photo img{width:100%;height:auto;aspect-ratio:1.28;object-fit:cover}
+.phone-header{position:relative;order:-1;top:auto;left:auto;right:auto;inset:auto;min-height:56px;padding:.5rem .85rem;border-radius:0}
