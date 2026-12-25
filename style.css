@@ -155,3 +155,125 @@ a{color:inherit}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{ou
 .phone-photo{overflow:visible}
 
 @media(min-width:651px){.cover-hero .native-hero-description{width:24%}}
+
+
+/* Accessible editorial typography — preserve the existing palette and Manrope. */
+html{font-size:100%}
+body{font-size:clamp(1rem,calc(.875rem + .35vw),1.25rem);line-height:1.6}
+h1,h2{font-size:clamp(2rem,5.25vw,5rem);line-height:1.16;letter-spacing:-.045em}
+h3{font-size:clamp(1.5rem,2.4vw,2.25rem);line-height:1.3}
+h4{font-size:clamp(1.125rem,1.7vw,1.5rem);line-height:1.35}
+.brief-grid h2{font-size:clamp(2rem,4.65vw,4.375rem)}
+.studio-content{font-size:clamp(1rem,calc(.92rem + .3vw),1.125rem)}
+p,li,dd,td,th,figcaption,button,a,summary{overflow-wrap:break-word}
+.card,.plan,.plan-intro,.phone-figure,.phone-plan,.contact-grid>div{min-width:0}
+.section-label,.eyebrow,.plan-badge{font-size:clamp(.8125rem,1.05vw,.9375rem);line-height:1.5}
+.small,.pill,.modality-list dd,.instructor-list p,.rating span,.plan>p,.contact-grid p,.contact-grid h4{font-size:clamp(.875rem,1.08vw,1rem);line-height:1.5}
+.sequence,.closing-note,.journey-steps,.text-link,.instructor-hero p,.plan-intro p{font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.6}
+.subtitle{font-size:clamp(1.125rem,1.7vw,1.5rem);opacity:1}
+.muted{color:var(--navy)}
+.glyphs{overflow-wrap:anywhere}
+.swatch span:last-child{font-size:max(.875rem,.77em)}
+.action,.mock-cta,.native-nav-cta{font-size:clamp(.9375rem,1.15vw,1rem);min-height:44px;min-width:44px;white-space:normal;line-height:1.3}
+.action,.mock-cta{padding:.75em 1.15em}
+.plan .action{padding:.7em 1em}
+.plan-bottom p{font-size:clamp(1.5rem,2.4vw,2.5rem);white-space:normal}
+.plan h4{font-size:clamp(1.125rem,1.5vw,1.375rem)}
+.method h3{font-size:clamp(1.5rem,2.65vw,2.375rem)}
+.method p,.first-copy{max-width:60ch}
+.modality-list dt{font-size:clamp(1.125rem,2vw,1.75rem);line-height:1.4}
+.schedule th{font-size:clamp(1rem,1.65vw,1.5rem);line-height:1.4}
+.schedule td{font-size:clamp(.875rem,1.15vw,1rem);line-height:1.5}
+.marquee{white-space:normal;overflow:visible;line-height:1.4;overflow-wrap:anywhere;margin-left:0;margin-right:0}
+.marquee span{color:var(--navy);background:var(--pink);border-radius:.15em;padding:0 .12em}
+.review-heading{flex-wrap:wrap}
+.review-list{scrollbar-width:auto}
+.review-list::-webkit-scrollbar{display:initial}
+.review-card small{font-size:.875rem;line-height:1.5}
+.review-controls .circle{width:44px;height:44px}
+.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact-grid p{overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{
+ outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 6px var(--white)
+}
+.skip-link{position:absolute;z-index:100;left:1rem;top:1rem;transform:translateY(-200%);background:var(--navy);color:var(--white);padding:.8rem 1rem;border-radius:.5rem}
+.skip-link:focus{transform:none}
+.mockup-expand{margin-top:1.25rem}
+.mockup-expand[aria-pressed="true"]{background:var(--navy);color:var(--white)}
+/* Hero copy in flow rather than fixed coordinates; navy backing guarantees contrast over photography. */
+.cover-demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(17rem,24%);gap:clamp(1rem,2vw,2rem);align-items:end;padding-right:0}
+.cover-phone{position:static;width:100%;margin:0 auto;max-width:25rem}
+.cover-browser{min-width:0}
+.browser-bar,.cover-browser .browser-bar{font-size:.875rem;min-height:2rem;padding:.4rem 1.5rem}
+.browser-bar .dots{display:none}
+.native-hero .hero-scene{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-content:space-between;align-items:start;gap:clamp(1rem,2cqw,2rem);min-height:clamp(25rem,62cqw,52rem);aspect-ratio:auto;padding:clamp(1rem,3cqw,2.5rem);overflow:visible;isolation:isolate}
+.native-hero .hero-photograph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;aspect-ratio:auto;z-index:-1}
+.native-hero .native-hero-header{position:relative;grid-column:1/-1;top:auto;left:auto;right:auto;display:flex;align-items:center;gap:1rem;background:var(--navy);border-radius:.5rem;padding:.65rem .85rem}
+.native-hero .native-brand{font-size:clamp(1.25rem,2.25cqw,1.625rem)}
+.native-hero .native-navigation{gap:clamp(.6rem,1.45cqw,1.2rem);font-size:.875rem;flex-wrap:wrap;justify-content:flex-end}
+.native-navigation a{white-space:normal;text-shadow:none;min-height:24px;min-width:24px;display:inline-flex;align-items:center}
+.native-hero .native-hero-title,.native-hero .native-hero-description{position:relative;top:auto;left:auto;width:auto;z-index:1;background:#06265be8;color:var(--white);padding:clamp(.85rem,2cqw,1.6rem);border-radius:.5rem;text-shadow:none;min-width:0}
+.native-hero .native-hero-title h3{font-size:clamp(1.5rem,3.8cqw,2.75rem);line-height:1.25;letter-spacing:-.025em}
+.native-hero .native-hero-description{font-size:clamp(1rem,1.45cqw,1.125rem);line-height:1.6;align-self:start}
+.native-hero .native-hero-description .mock-cta{font-size:1rem;min-height:44px;max-width:100%;margin-top:1rem}
+.native-hero .native-hero-wordmark{grid-column:1/-1;position:relative;left:auto;bottom:auto;top:auto;width:100%;font-size:clamp(4rem,24cqw,20rem);transform:none;line-height:.95;align-self:end;overflow:hidden;padding:0;color:#ffffffb8;pointer-events:none}
+.mock-menu summary{width:44px;height:44px;min-width:44px;min-height:44px;font-size:1rem}
+.mock-menu nav{font-size:1rem;max-width:calc(100vw - 3rem);min-width:10rem;padding:.65rem}
+.mock-menu nav a{white-space:normal;min-height:44px;display:flex;align-items:center}
+.mock-menu nav>.native-nav-cta{justify-content:center}
+.phone-header{background:var(--navy);border-radius:.5rem;padding:.5rem .65rem;top:5%;left:5%;right:5%}
+.phone-header .native-brand{font-size:1.25rem}
+.phone-header .mock-menu summary{min-width:44px;min-height:44px}
+.phone-hero-copy h3{font-size:clamp(1.5rem,9cqw,2.25rem)}
+.phone-hero-copy p,.compact-phone-hero .phone-hero-copy p,.phone-method-copy p,.phone-modalities dd,.phone-plans>p,.phone-plan p{font-size:clamp(.875rem,4.5cqw,1rem);line-height:1.6}
+.phone-method-copy h3,.phone-modalities h3{font-size:clamp(1.25rem,7cqw,1.75rem);line-height:1.3}
+.phone-modalities dt,.phone-plans>h4,.phone-plan h4,.phone-plan-arch h4{font-size:clamp(1.125rem,6.5cqw,1.5rem);line-height:1.35}
+.phone-plans h3{font-size:clamp(2rem,13cqw,3rem)}
+.phone-hero-copy .mock-cta,.phone-method-copy .mock-cta,.phone-modalities .mock-cta,.phone-plan .mock-cta,.phone-plan-arch .mock-cta{font-size:.9375rem;min-height:44px;line-height:1.35}
+.phone-plan>div{flex-wrap:wrap}
+.phone-plan strong{font-size:clamp(1.375rem,8cqw,2rem);white-space:normal}
+.phone-plan-arch p{font-size:clamp(1.5rem,12cqw,3rem)}
+.phone-figure figcaption{font-size:1rem;line-height:1.5}
+.phone-figure{max-width:25rem}
+.native-mobile-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.3vw,2.5rem);padding:1rem 0 0}
+.cover-demo.is-expanded,.native-mobile-grid.is-expanded{grid-template-columns:minmax(0,1fr)}
+.cover-demo.is-expanded .cover-phone,.native-mobile-grid.is-expanded .phone-figure{max-width:32rem;width:100%;margin:0 auto;transform:none}
+@container(max-width:43rem){
+ .native-hero .hero-scene{display:flex;flex-direction:column;min-height:0;gap:0;padding:0;background:var(--navy);overflow:visible}
+ .native-hero .hero-photograph{position:static;width:100%;height:auto;aspect-ratio:1.4;object-fit:cover;z-index:auto;order:1}
+ .native-hero .native-hero-header{order:0;width:100%;border-radius:0;padding:.6rem 1rem}
+ .native-hero .native-navigation{display:none}
+ .native-hero .mock-menu{display:block}
+ .native-hero .native-hero-title,.native-hero .native-hero-description{order:2;width:100%;padding:1rem 1rem 0;background:var(--navy);border-radius:0}
+ .native-hero .native-hero-description{padding-bottom:1rem}
+ .native-hero .native-hero-wordmark{order:3;align-self:start;padding:0 .5rem;font-size:28cqw}
+}
+@media(max-width:70rem){
+ .cover-demo{grid-template-columns:minmax(0,1fr)}
+ .native-mobile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+ .phone-figure{transform:none;margin:0 auto}
+ .plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .plan-intro{grid-column:1/-1}
+}
+@media(max-width:48rem){
+ .native-mobile-grid{grid-template-columns:minmax(0,1fr)}
+ .phone-figure,.cover-phone{width:100%;max-width:25rem;margin:0 auto}
+ .mockup-expand{display:none}
+ .modality-list>div{grid-template-columns:minmax(0,1fr);gap:.3rem}
+ .modality-list dt,.modality-list dd{grid-column:1;grid-row:auto;text-align:left}
+ .instructor-hero{grid-template-columns:1fr;gap:1rem}
+ .instructor-hero h3,.instructor-photo,.instructor-hero p{grid-column:1;grid-row:auto;margin:0}
+ .instructor-photo{justify-self:center}
+ .instructor-hero p{max-width:none}
+ .plan-grid{grid-template-columns:minmax(0,1fr)}
+ .schedule td,.schedule th{font-size:1rem}
+ .review-card{flex-basis:90%}
+}
+@media(max-width:25rem){
+ .contact-grid{grid-template-columns:minmax(0,1fr)}
+ .section-label{flex-wrap:wrap;gap:.45rem}
+ .section-label span+span{max-width:none;text-align:left}
+ .phone-frame{border-width:4px}
+ .phone-plan .mock-cta{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
