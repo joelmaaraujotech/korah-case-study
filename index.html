@@ -9,11 +9,13 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="case">
+<a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+<main class="case" id="conteudo" tabindex="-1">
 <section class="panel pink intro" id="design-1" aria-labelledby="cover-title">
   <div class="section-label"><span>01 / TELA PRINCIPAL</span></div>
   <h1 id="cover-title">Ritmo calmo.<br>Primeiro passo claro.</h1>
-  <div class="cover-demo" aria-label="Composição editável da página inicial em desktop e mobile">
+  <button class="action outline mockup-expand" type="button" aria-controls="cover-mockups" aria-pressed="false" data-expand-mockups>Ampliar mockups</button>
+  <div class="cover-demo" id="cover-mockups" aria-label="Composição editável da página inicial em desktop e mobile">
   <div class="cover-browser"><div class="browser-bar"><span aria-hidden="true" class="dots">● ● ●</span><span>Korah / estúdio de pilates</span></div><div class="native-hero cover-hero">
    <div class="hero-scene">
      <img class="hero-photograph" src="assets/hero-korah-clean.png" alt="Mulher praticando alongamento lateral no reformer" width="1586" height="992" fetchpriority="high">
@@ -115,7 +117,7 @@
       <tr><td>20:30</td><th scope="row">Alongamento</th><td>Olga</td><td>Há vagas</td></tr>
       </tbody></table></div>
       <div class="actions"><a href="#first-class" class="action navy-action">Agendar</a><a href="#schedule" class="action outline">Ver horários completos</a></div>
-      <p class="marquee"><span>Força</span> Equilíbrio Silêncio <span>Força</span> Equilíbrio</p>
+      <p class="marquee" aria-label="Força, equilíbrio, silêncio"><span>Força</span> Equilíbrio Silêncio <span>Força</span> Equilíbrio</p>
     </section>
     <section class="studio-content reviews" id="design-5" aria-labelledby="review-title">
       <div class="review-heading"><h3 id="review-title">Avaliações</h3><p class="rating">4,9 <span>de 5<br>300 avaliações</span></p></div>
@@ -125,7 +127,7 @@
         <article class="review-card"><p>«A turma das oito da manhã salvou minha rotina. Uma hora antes do trabalho, e o dia todo muda»</p><small>Ira, 27, treina há oito meses</small></article>
         <article class="review-card"><p>«Cheguei com o pescoço travado depois do trabalho. Em dois meses a dor sumiu de vez»</p><small>Kalia, 34, treina há quatro meses</small></article>
       </div>
-      <div class="review-controls"><button type="button" class="circle" data-scroll="-1" aria-label="Depoimento anterior">←</button><button type="button" class="circle" data-scroll="1" aria-label="Próximo depoimento">→</button></div>
+      <div class="review-controls"><button type="button" class="circle" aria-controls="review-list" data-scroll="-1" aria-label="Depoimento anterior">←</button><button type="button" class="circle" data-scroll="1" aria-label="Próximo depoimento">→</button></div>
     </section>
     <section class="studio-content plans" id="plans" aria-labelledby="plan-title">
       <h3 id="plan-title">Planos</h3>
@@ -153,7 +155,8 @@
   <div class="section-label"><span>06 / MOBILE</span></div>
   <h2 id="mobile-title">Atenção a você.<br>Sempre à mão.</h2>
   <p class="subtitle">O mesmo caráter — em formato compacto.</p>
-  <div class="native-mobile-grid" aria-label="Mockups móveis reconstruídos em HTML">
+  <button class="action outline mockup-expand" type="button" aria-controls="mobile-mockups" aria-pressed="false" data-expand-mockups>Ampliar mockups</button>
+  <div class="native-mobile-grid" id="mobile-mockups" aria-label="Mockups móveis reconstruídos em HTML">
  <figure class="phone-figure phone-figure-left"><div class="phone-frame"><div class="phone-hero ">
    <div class="phone-photo">
      <img src="assets/hero-korah-clean.png" alt="Aluna no reformer" width="1586" height="992" loading="lazy">
